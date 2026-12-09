@@ -537,7 +537,7 @@
     "@raycast/utils": "^1.18.1",
     "mathjs": "^11.8.2",
     "svgo": "^3.0.2",
-    "tar": "^6.2.0"
+    "tar": "^8.0.2"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^1.0.11",
